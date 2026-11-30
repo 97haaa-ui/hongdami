@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f2ef">
+  <meta name="description" content="홍다미 상세페이지 디자인 포트폴리오">
+  <title>상세페이지 — Hong Dami Portfolio</title>
+  <link rel="stylesheet" href="detail.css">
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="brand" href="index.html#top" aria-label="홍다미 포트폴리오 메인으로">Hong Dami<span> / Portfolio</span></a>
+    <nav aria-label="페이지 탐색">
+      <a href="#overview">작업 소개</a>
+      <a href="index.html#work">프로젝트 목록</a>
+      <a href="#detail">상세페이지</a>
+      <a href="#thumbnails" id="thumbnail-nav" hidden>썸네일</a>
+    </nav>
+  </header>
+  <main id="top">
+    <div class="shell">
+      <div class="intro">
+        <div><p class="eyebrow" id="intro-label">Detail Page Design</p><h1 id="project-title"></h1></div>
+        <p class="intro-note">모바일 화면과 상세페이지 흐름을<br>한눈에 보여주는 프로젝트 메인컷</p>
+      </div>
+      <section class="stage" id="stage" aria-label="프로젝트 포트폴리오 메인컷">
+        <div class="stage-inner">
+          <div class="phone-wrap"><div class="phone" aria-label="상세페이지 모바일 목업"><span class="phone-island" aria-hidden="true"></span><div class="phone-screen"><img id="phone-image" alt="" fetchpriority="high"></div></div></div>
+          <div class="rail" id="rail-front" aria-label="상세페이지 전반부 이어붙인 컷"></div>
+          <div class="rail" id="rail-middle" aria-label="상세페이지 중반부 이어붙인 컷"></div>
+          <div class="rail" id="rail-back" aria-label="상세페이지 후반부 이어붙인 컷"></div>
+        </div>
+        <div class="stage-shade"></div>
+      </section>
+      <div class="stage-caption"><span><strong>Mobile mockup</strong> · Detail page flow</span><span id="stage-product"></span></div>
+      <section class="summary" id="overview" aria-label="작업 소개"></section>
+    </div>
+    <section class="detail-section" id="detail">
+      <div class="shell">
+        <div class="section-heading"><div><p class="eyebrow">Full Detail Page</p><h2>상세페이지 전체 보기</h2></div><p>원본 순서대로 이어서 볼 수 있습니다.<br>움직이는 장면은 GIF로 재생됩니다.</p></div>
+        <div class="detail-page" id="full-page"></div>
+      </div>
+    </section>
+    <section class="thumb-section shell" id="thumbnails" hidden>
+      <div class="section-heading"><div><p class="eyebrow">Thumbnail Design</p><h2>상품 썸네일</h2></div><p>각 이미지를 선택하면 크게 볼 수 있습니다.</p></div>
+      <div class="thumb-grid" id="thumb-grid"></div>
+      <p class="thumb-note" id="thumb-note"></p>
+    </section>
+  </main>
+  <footer class="shell"><span><strong>Hong Dami</strong> / Detail page portfolio</span><a href="index.html#work">프로젝트 목록으로</a></footer>
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="썸네일 크게 보기"><button type="button" aria-label="닫기">×</button><img alt=""></div>
+  <script src="detail.js"></script>
+</body>
+</html>
