@@ -58,7 +58,27 @@ const projects = {
     ],
     thumbNote: '1000 × 1000 px · 제공된 원본 이미지'
   },
-  pure: {
+  nova: {
+    title: 'Nova Screen Curtain', ko: '노바 가리개 커튼 15종',
+    caption: 'Nova / 15 graphic curtain designs',
+    files: numbered('nova', 19),
+    summary: [
+      ['01 / GRAPHIC DESIGN', '15종의 커튼 그래픽 디자인', '쉬폰과 캔버스 가리개 커튼에 적용할 패턴 그래픽을 모두 직접 디자인했습니다. 꽃, 식물, 과일, 키친, 키즈 모티프를 각 공간에 어울리는 시리즈로 구성했습니다.'],
+      ['02 / DETAIL PAGE', '기획 참여부터 페이지 제작까지', '상세페이지 기획에 참여하고, 패턴별 연출 이미지와 설치 형태를 이어 보여주는 상세페이지를 제작했습니다.'],
+      ['03 / AI STYLING', '패턴에 맞춘 인테리어 배경', 'AI를 활용해 각 그래픽의 분위기에 어울리는 실내 배경으로 연출 이미지를 편집했습니다.']
+    ],
+    thumbs: [
+      ['nova-thumb-sun-giraffe.jpg', '햇님과기린 쉬폰 커튼 상품 썸네일'],
+      ['nova-thumb-recipe.jpg', '더레시피 쉬폰 커튼 상품 썸네일'],
+      ['nova-thumb-apple.jpg', '애플바스켓 쉬폰 커튼 상품 썸네일'],
+      ['nova-thumb-coffee.jpg', '커피타임 쉬폰 커튼 상품 썸네일'],
+      ['nova-thumb-canvas-daisy.jpg', '데이지가든 캔버스 커튼 상품 썸네일'],
+      ['nova-thumb-canvas-coffee.jpg', '커피타임 캔버스 커튼 상품 썸네일'],
+      ['nova-thumb-canvas-tulip.jpg', '튤립가든 캔버스 커튼 상품 썸네일'],
+      ['nova-thumb-canvas-recipe.jpg', '더레시피 캔버스 커튼 상품 썸네일']
+    ],
+    thumbNote: '1000 × 1000 px · 쉬폰 4컷 / 캔버스 4컷 · 제공된 원본 이미지'
+  },  pure: {
     title: 'Pure Clean', ko: '퓨어클린 알러지케어 사계절 차렵이불',
     caption: 'Pure Clean / bedding',
     files: [...numbered('pure', 6), 'pure_06(1).jpg', ...numbered('pure', 19, [10, 12, 15, 16]).slice(6)],
